@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>알록달록 구구단 팡팡!</title>
+    <!-- 구글 폰트 Jua 가져오기 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>🌈 구구단 팡팡! 🚀</h1>
+            <div class="score-board">
+                <span class="star-icon">⭐</span> 점수: <span id="score">0</span>
+            </div>
+            <div class="time-board">
+                <span class="clock-icon">⏰</span> 시간: <span id="timer">60</span>초
+            </div>
+        </header>
+        
+        <main>
+            <!-- 게임 시작 화면 -->
+            <div id="start-screen" class="screen active">
+                <h2>60초 동안 구구단 왕에 도전해봐!</h2>
+                <button id="start-btn" class="bouncy-btn start-btn">게임 시작! 🎮</button>
+            </div>
+
+            <!-- 게임 진행 화면 -->
+            <div id="game-screen" class="screen">
+                <div class="question-container">
+                    <div id="question" class="question-text">2 x 3 = ?</div>
+                </div>
+                
+                <div class="options-container">
+                    <button class="option-btn bouncy-btn" data-index="0">1</button>
+                    <button class="option-btn bouncy-btn" data-index="1">2</button>
+                    <button class="option-btn bouncy-btn" data-index="2">3</button>
+                    <button class="option-btn bouncy-btn" data-index="3">4</button>
+                </div>
+
+                <div id="feedback" class="feedback-text hidden">정답! 🎉</div>
+            </div>
+
+            <!-- 게임 종료 화면 -->
+            <div id="end-screen" class="screen">
+                <h2>우와! 끝났어! 🎉</h2>
+                <div class="final-score-text">내 점수는: <span id="final-score">0</span>점</div>
+                <button id="restart-btn" class="bouncy-btn start-btn">다시 하기! 🔄</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
